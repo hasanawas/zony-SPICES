@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Option 3 · Fresh Grocer App · Zony Spices</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#16a34a;--g-l:#e8f7ed;--ink:#0f172a;--mute:#64748b;--bg:#f6f8f6;--line:#e5e7eb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Plus Jakarta Sans",sans-serif;padding-bottom:80px}
+img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}
+.w{width:min(1180px,100% - 28px);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.hd{display:flex;align-items:center;gap:16px;padding:10px 0}
+.hd img{height:44px;border-radius:10px}
+.loc{font-size:.78rem;color:var(--mute);line-height:1.2}.loc b{display:block;color:var(--ink);font-size:.9rem}
+.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--bg);border-radius:12px;padding:0 14px;max-width:520px;margin-left:auto}
+.search input{border:0;background:none;padding:12px 0;width:100%;font:inherit;outline:0}
+.wa{background:var(--g);color:#fff;font-weight:700;padding:11px 16px;border-radius:12px;font-size:.88rem;white-space:nowrap}
+.banner{margin:18px auto;border-radius:22px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;background:linear-gradient(120deg,#14532d,#16a34a);color:#fff;min-height:280px}
+.banner .t{padding:36px}
+.banner small{background:#ffffff26;padding:5px 10px;border-radius:99px;font-weight:700;font-size:.75rem}
+.banner h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.05;margin:14px 0 10px;font-weight:800;letter-spacing:-.02em}
+.banner p{opacity:.9;margin:0 0 20px}
+.banner .b{background:#fff;color:var(--g);font-weight:800;padding:12px 18px;border-radius:12px;display:inline-block}
+.banner .im{background:url(../assets/img/products/dry-fruits.jpg) center/cover}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
+.perks div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:700;font-size:.86rem;display:flex;gap:10px;align-items:center}
+.perks i{width:34px;height:34px;border-radius:10px;background:var(--g-l);display:grid;place-items:center;font-style:normal}
+h2{font-size:1.35rem;margin:26px 0 14px;font-weight:800;display:flex;justify-content:space-between;align-items:center}
+h2 a{font-size:.85rem;color:var(--g)}
+.cats{display:flex;gap:14px;overflow:auto;padding-bottom:6px}
+.cats button{flex:none;background:none;border:0;cursor:pointer;display:grid;justify-items:center;gap:6px;font:700 .8rem "Plus Jakarta Sans";color:var(--ink);width:92px}
+.cats button span{width:76px;height:76px;border-radius:50%;background:#fff center/cover;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.cats button.on span{box-shadow:0 0 0 3px var(--g)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:6px}
+.card .im{position:relative}.card img{border-radius:12px;aspect-ratio:1;object-fit:cover;width:100%}
+.card .tag{position:absolute;top:8px;left:8px;background:#facc15;font-size:.7rem;font-weight:800;padding:3px 8px;border-radius:6px}
+.card .sz{font-size:.75rem;color:var(--mute);font-weight:600}
+.card h3{font-size:.95rem;margin:0;line-height:1.3}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.card b{font-size:1rem}
+.card a{border:1.5px solid var(--g);color:var(--g);font-weight:800;padding:6px 14px;border-radius:10px;font-size:.85rem}
+.card a:hover{background:var(--g);color:#fff}
+.whole{margin:30px auto;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+.whole h3{margin:0;font-size:1.3rem}.whole p{margin:4px 0 0;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:.85rem;padding:20px}
+.bn{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);display:none;justify-content:space-around;padding:8px 0 calc(8px + env(safe-area-inset-bottom));z-index:10}
+.bn a{display:grid;justify-items:center;font-size:.7rem;font-weight:700;color:var(--mute)}.bn a.on{color:var(--g)}.bn i{font-style:normal;font-size:1.3rem}
+.opt{position:fixed;left:12px;top:70px;background:#000;color:#fff;font:600 12px sans-serif;padding:6px 10px;border-radius:6px;z-index:30}
+@media(max-width:760px){.loc,.hd .wa{display:none}.banner{grid-template-columns:1fr}.banner .im{height:180px;order:-1}.banner .t{padding:22px}.perks{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr}.bn{display:flex}}
+</style></head><body>
+<a class="opt" href="./">← All options · 3 of 5</a>
+<header><div class="w hd"><img src="../assets/img/logo-round.jpg" alt="Zony Spices"><div class="loc">Deliver islandwide<b>Mawanella · Open till 11 PM</b></div><label class="search">🔍<input id="q" placeholder="Search chilli, cashews, coconut oil…"></label><a class="wa" data-wa href="#">WhatsApp</a></div></header>
+<main class="w">
+<section class="banner"><div class="t"><small>Retail & Wholesale</small><h1>Where flavor begins.<br>Delivered to your door.</h1><p>Spices, dry fruits, nuts and coconut oil. Order in one tap on WhatsApp.</p><a class="b" href="#shop">Start shopping</a></div><div class="im"></div></section>
+<div class="perks"><div><i>✓</i>Premium quality</div><div><i>🌿</i>Fresh stock</div><div><i>🚚</i>Islandwide delivery</div><div><i>🏪</i>Wholesale rates</div></div>
+<h2>Shop by category</h2><div class="cats" id="cats"></div>
+<h2 id="shop">All products <a href="#">View all</a></h2><div class="grid" id="grid"></div>
+<section class="whole"><div><h3>Running a shop, hotel or restaurant?</h3><p>Get wholesale prices and regular delivery.</p></div><a class="wa" data-wa href="#">Bulk enquiry</a></section>
+</main>
+<footer>Zony Spices · In front of Cargills Food City, Mawanella · 077 909 9824</footer>
+<nav class="bn"><a class="on" href="#"><i>🏠</i>Home</a><a href="#cats"><i>▦</i>Categories</a><a href="#shop"><i>🔍</i>Search</a><a data-wa href="#"><i>💬</i>Order</a></nav>
+<script src="../assets/js/products.js"></script><script src="opt.js"></script>
+<script>
+var tpl=function(p){var v=p.variants[0];return '<div class="card"><div class="im"><img src="'+Z.img(p)+'" alt="" loading="lazy">'+(p.badge?'<span class="tag">'+p.badge+'</span>':'')+'</div><span class="sz">'+v.size+(p.variants.length>1?' · +'+(p.variants.length-1)+' more':'')+'</span><h3>'+p.name.en+'</h3><div class="row"><b>'+Z.lkr(v.price)+'</b><a target="_blank" rel="noopener" href="'+Z.order(p,v)+'">ADD</a></div></div>'};
+Z.render('#grid',tpl);
+var reps={spices:'chilli-powder',tea:'green-tea',dryfruits:'dried-mango',pantry:'coconut-oil'};
+var cats=document.getElementById('cats');
+cats.innerHTML='<button class="on" data-c="all"><span style="background-image:url(../assets/img/products/dry-fruits.jpg)"></span>All</button>'+Z.C.map(function(c){return '<button data-c="'+c.id+'"><span style="background-image:url(../assets/img/products/'+reps[c.id]+'.jpg)"></span>'+c.name.en+'</button>'}).join('');
+cats.onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(cats.children,function(x){x.classList.toggle('on',x===b)});Z.render('#grid',tpl,b.dataset.c==='all'?Z.P:Z.P.filter(function(p){return p.category===b.dataset.c}))};
+document.getElementById('q').oninput=function(e){var q=e.target.value.toLowerCase();Z.render('#grid',tpl,Z.P.filter(function(p){return (p.name.en+' '+p.desc.en).toLowerCase().indexOf(q)>-1}))};
+</script>
+</body></html>
