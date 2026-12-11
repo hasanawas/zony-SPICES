@@ -1,7 +1,7 @@
 # Zony Spices website
 
 Static website for **Zony Spices**, Mawanella. *Where Flavor Begins.*
-Retail & wholesale spices, dry fruits, nuts, coconut oil and sambal, with ordering through WhatsApp.
+Retail & wholesale spices, dry fruits, nuts, coconut oil and sambal. Customers fill a cart and send the whole order to WhatsApp in one message.
 
 Plain HTML, CSS and JavaScript. No build step, hosted free on GitHub Pages.
 
@@ -12,8 +12,13 @@ Plain HTML, CSS and JavaScript. No build step, hosted free on GitHub Pages.
 | Products, sizes, prices, badges, categories | `assets/js/products.js` |
 | WhatsApp number, email, opening hours, "sample price" / "sample review" labels | `ZONY_SETTINGS` at the top of `assets/js/products.js` |
 | Any text on the page in English, Sinhala or Tamil | `assets/js/i18n.js` |
-| Reviews | the `REVIEWS` section in `index.html` |
-| Colours and fonts | `:root` at the top of `assets/css/style.css` |
+| Reviews | the `SAMPLE REVIEWS` section in `index.html` |
+
+The cart is saved in the customer's browser, so it survives a page reload. Checkout opens WhatsApp with every item, quantity, line total, subtotal, delivery or pickup, name, phone and address. There is no online payment; the shop confirms the delivery charge on WhatsApp.
+
+Design options that were explored are kept in `/options/` for reference.
+| Colours and fonts | `:root` at the top of `assets/css/site.css` |
+| Cart behaviour (delivery/pickup, checkout message) | `assets/js/cart.js` |
 | Product photos | `assets/img/products/` (card photo, 4:3) and `assets/img/posters/` (full poster) |
 
 You can edit any file directly on github.com (open the file, click the pencil icon, then **Commit changes**). The live site updates in about a minute.

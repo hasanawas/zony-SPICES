@@ -1,0 +1,174 @@
+/* ZONY SPICES — site styles. Brand colours in :root */
+
+:root{--bg:#070807;--s1:#0f120e;--s2:#161a14;--line:rgba(255,255,255,.08);--fg:#f3f1ea;--mute:#9da394;--g:#1f9a2e;--g2:#2ab83d;--gold:#d6ad5c;--gold2:#f0d595;
+--cart-bg:#0f120e;--cart-fg:#f3f1ea;--cart-mute:#9da394;--cart-line:rgba(255,255,255,.1);--cart-accent:#1f9a2e;--cart-font:Manrope,sans-serif;--cart-radius:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}a{color:inherit}[hidden]{display:none!important}
+.w{width:min(1240px,100% - 40px);margin:auto}:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.ic{width:20px;height:20px;flex:none}
+.serif{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;color:var(--gold2)}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(7,8,7,.86);backdrop-filter:blur(16px);border-color:var(--line)}
+.hd{display:flex;align-items:center;gap:28px;height:76px}
+.logo{height:66px;align-self:flex-start;filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
+nav{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:.93rem}
+nav a{text-decoration:none;color:#d9dcd2;position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .3s}
+nav a:hover::after{transform:none}
+.cartbtn{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border-radius:99px;border:1px solid rgba(214,173,92,.5);background:rgba(0,0,0,.35);color:#fff;font:700 .92rem Manrope;cursor:pointer;backdrop-filter:blur(8px)}
+.cartbtn .n{background:var(--gold);color:#111;border-radius:99px;min-width:22px;height:22px;font-size:.74rem;font-weight:800;display:grid;place-items:center;padding:0 6px}
+/* hero */
+.hero{position:relative;min-height:min(100svh,940px);display:grid;align-items:center;overflow:hidden;background:radial-gradient(700px 500px at 75% 50%,rgba(214,173,92,.12),transparent 70%),var(--bg)}
+.hero .bg{position:absolute;top:0;bottom:0;right:0;width:58%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.08);animation:kb 18s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:160px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero .in{position:relative;z-index:2;padding:120px 0 70px}
+.ey{display:flex;align-items:center;gap:12px;color:var(--gold2);font-weight:700;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;margin:0 0 20px}
+.ey::before{content:"";width:40px;height:1px;background:var(--gold)}
+h1{font:400 clamp(3.2rem,9vw,8.4rem)/.9 "Alfa Slab One",serif;margin:0 0 22px;letter-spacing:-.01em;max-width:11ch}
+h1 .serif{font-size:.62em;display:block;margin-top:8px;letter-spacing:0}
+.lead{font-size:clamp(1.02rem,1.4vw,1.2rem);color:#d5d8cf;max-width:34em;margin:0 0 30px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 28px;border-radius:99px;font-weight:800;text-decoration:none;border:1px solid transparent;font-size:1rem;transition:transform .2s,background .2s}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--g);color:#fff;box-shadow:0 12px 30px -10px rgba(42,184,61,.7)}.btn.p:hover{background:var(--g2)}
+.btn.o{border-color:rgba(240,213,149,.55);color:var(--gold2)}.btn.o:hover{background:rgba(214,173,92,.1)}
+.stats{display:flex;gap:40px;margin-top:46px;padding-top:24px;border-top:1px solid var(--line);flex-wrap:wrap}
+.stats b{display:block;font:400 1.6rem "Alfa Slab One";color:#fff}.stats span{color:var(--mute);font-size:.85rem}
+/* sections */
+.sec{padding:110px 0}
+.kick{display:flex;align-items:center;gap:12px;color:var(--gold2);font-weight:700;font-size:.76rem;letter-spacing:.24em;text-transform:uppercase;margin:0 0 14px}
+.kick::before{content:"";width:28px;height:1px;background:var(--gold)}
+h2{font:400 clamp(2.2rem,5vw,4rem)/1 "Alfa Slab One",serif;margin:0}
+h2 .serif{font-size:.8em}
+/* signature row */
+.sig{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:18px;margin-top:40px}
+.sig a{position:relative;border-radius:24px;overflow:hidden;min-height:440px;text-decoration:none;isolation:isolate}
+.sig a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.sig a:hover img{transform:scale(1.06)}
+.sig a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.88));z-index:-1}
+.sig .t{position:absolute;left:24px;right:24px;bottom:22px}
+.sig small{color:var(--gold2);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.7rem}
+.sig h3{font:400 1.8rem/1.05 "Alfa Slab One";margin:6px 0 0}
+.sig .go{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-weight:700;font-size:.9rem;color:#fff;opacity:.85}
+/* shop */
+.shop-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.srch{display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(255,255,255,.25);min-height:48px;width:min(340px,100%)}
+.srch input{flex:1;border:0;background:none;color:inherit;font:inherit;font-size:16px;outline:0}.srch .ic{color:var(--mute)}
+.chips{position:sticky;top:76px;z-index:20;background:linear-gradient(var(--bg) 80%,transparent);display:flex;gap:10px;overflow-x:auto;padding:14px 0 18px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid var(--line);background:var(--s1);color:#d9dcd2;font:700 .88rem Manrope;cursor:pointer;transition:all .2s}
+.chips button small{color:var(--mute);margin-left:4px}
+.chips button[aria-pressed=true]{background:var(--gold);color:#111;border-color:var(--gold)}.chips button[aria-pressed=true] small{color:#4a3a14}
+.note{color:var(--mute);font-size:.82rem;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+.pc{background:var(--s1);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .35s}
+.pc:hover{transform:translateY(-4px);border-color:rgba(214,173,92,.35);box-shadow:0 30px 60px -30px rgba(0,0,0,.9)}
+.pc-im{position:relative;aspect-ratio:1;overflow:hidden;background:#000}
+.pc-im img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.pc:hover .pc-im img{transform:scale(1.06)}
+.pc-bd{position:absolute;top:14px;left:14px;background:rgba(7,8,7,.75);backdrop-filter:blur(6px);color:var(--gold2);border:1px solid rgba(214,173,92,.45);font-weight:700;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:99px}
+.pc-bo{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pc-cat{margin:0;color:var(--gold2);font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.pc-nm{margin:0;font:400 1.35rem/1.12 "Alfa Slab One"}
+.pc-ds{margin:0;color:var(--mute);font-size:.88rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-sz{display:flex;flex-wrap:wrap;gap:6px}
+.pc-sz button{min-height:36px;padding:0 13px;border-radius:99px;border:1px solid rgba(255,255,255,.14);background:none;color:#d9dcd2;font:700 .78rem Manrope;cursor:pointer;transition:all .2s}
+.pc-sz button[aria-pressed=true]{border-color:var(--gold);color:var(--gold2);background:rgba(214,173,92,.1)}
+.pc-ft{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.pc-pr{font-weight:800;font-size:1.2rem;white-space:nowrap}
+.pc-add{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 20px;border-radius:99px;border:0;background:var(--g);color:#fff;font:800 .9rem Manrope;cursor:pointer;transition:background .2s,transform .15s}
+.pc-add:hover{background:var(--g2)}.pc-add:active{transform:scale(.96)}.pc-add.done{background:var(--gold);color:#111}
+.empty{color:var(--mute);text-align:center;padding:30px}
+/* promise */
+.promise{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-block:1px solid var(--line)}
+.promise div{padding:34px 26px}.promise div+div{border-left:1px solid var(--line)}
+.promise .ic{width:30px;height:30px;color:var(--gold2);margin-bottom:14px}
+.promise b{display:block;font-size:1.05rem;margin-bottom:4px}.promise span{color:var(--mute);font-size:.9rem}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story .ph{position:relative}.story .ph img{border-radius:24px}
+.story .ph::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--gold);border-radius:24px;z-index:-1}
+.story blockquote{font:500 italic clamp(1.6rem,2.6vw,2.2rem)/1.3 "Cormorant Garamond",serif;color:var(--gold2);margin:22px 0}
+.story p{color:#c9cdc2}
+/* wholesale */
+.ws{position:relative;border-radius:30px;overflow:hidden;padding:80px 60px;isolation:isolate}
+.ws img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.ws::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,20,9,.95) 30%,rgba(7,20,9,.55));z-index:-1}
+.ws p{color:#d3dccf;max-width:30em;margin:16px 0 28px;font-size:1.08rem}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.rev{background:var(--s1);border:1px solid var(--line);border-radius:22px;padding:28px}
+.rev .st{color:var(--gold);letter-spacing:3px}
+.rev q{display:block;font:500 italic 1.3rem/1.4 "Cormorant Garamond",serif;margin:12px 0 16px;color:#ece9df}
+.rev span{color:var(--mute);font-size:.88rem}.rev em{display:inline-block;margin-top:10px;font-style:normal;font-size:.7rem;color:#111;background:var(--gold2);padding:2px 8px;border-radius:99px;font-weight:700}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:stretch}
+.vl li{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}.vl{list-style:none;padding:0;margin:26px 0}
+.vl .ic{color:var(--gold2);margin-top:3px}.vl span{display:block;color:var(--mute);font-size:.92rem}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:380px}.map iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg) contrast(.9)}
+footer{margin-top:90px;border-top:1px solid var(--line)}
+.fb{background:linear-gradient(90deg,#0b3d13,var(--g),#0b3d13)}
+.fb .w{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 0;font-weight:700}
+.fb .po{font-family:"Alfa Slab One";background:#000;padding:8px 16px;border-radius:10px 10px 10px 0}
+.fz{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:26px 0 110px;color:var(--mute);font-size:.88rem}
+.bar{position:fixed;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(15,18,14,.92);backdrop-filter:blur(14px);border:1px solid rgba(214,173,92,.4);color:#fff;border-radius:18px;padding:10px 10px 10px 18px;box-shadow:0 20px 40px rgba(0,0,0,.6);font:inherit;cursor:pointer}
+.bar b{font-size:1rem}.bar small{display:block;color:var(--gold2);font-size:.82rem;font-weight:700}
+.bar .go{background:var(--g);color:#fff;border-radius:14px;padding:12px 18px;font-weight:800;display:flex;gap:6px;align-items:center}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+
+@media(min-width:900px){.bar{display:none}}
+@media(max-width:899px){.hero{align-items:end;min-height:auto}.hero .bg{width:100%;height:auto;aspect-ratio:1080/750;bottom:auto;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}.hero .in{padding:82vw 0 40px}nav{display:none}.hd{justify-content:space-between}.logo{height:56px}.sig{grid-template-columns:1fr 1fr}.sig a:first-child{grid-column:span 2;min-height:320px}.sig a{min-height:240px}.sig h3{font-size:1.3rem}.promise{grid-template-columns:1fr 1fr}.promise div:nth-child(3){border-left:0}.promise div:nth-child(n+3){border-top:1px solid var(--line)}.story,.visit{grid-template-columns:1fr;gap:40px}.revs{grid-template-columns:1fr}.ws{padding:48px 24px}.sec{padding:80px 0}}
+@media(max-width:560px){.w{width:calc(100% - 28px)}.grid{grid-template-columns:1fr 1fr;gap:12px}.pc{border-radius:18px}.pc-bo{padding:12px;gap:8px}.pc-nm{font-size:1.02rem}.pc-ds{display:none}.pc-ft{flex-direction:column;align-items:stretch;gap:8px;padding-top:10px}.pc-add{justify-content:center;min-height:44px}.pc-sz button{font-size:.72rem;padding:0 9px;min-height:34px}.pc-pr{font-size:1.05rem}.stats{gap:24px}.stats b{font-size:1.25rem}.promise div{padding:22px 16px}h1{font-size:3.3rem}.ctas .btn{flex:1 1 100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+
+/* ---------- language-specific fonts ---------- */
+html[lang="si"]{--fs:"Noto Serif Sinhala";--fb:"Noto Sans Sinhala"}
+html[lang="ta"]{--fs:"Noto Serif Tamil";--fb:"Noto Sans Tamil"}
+html[lang="si"] body,html[lang="ta"] body{font-family:var(--fb),Manrope,sans-serif}
+html[lang="si"] h1,html[lang="ta"] h1,html[lang="si"] h2,html[lang="ta"] h2,html[lang="si"] .pc-nm,html[lang="ta"] .pc-nm,html[lang="si"] .sig h3,html[lang="ta"] .sig h3,html[lang="si"] .stats b,html[lang="ta"] .stats b,html[lang="si"] .fb .po,html[lang="ta"] .fb .po,html[lang="si"] .sign,html[lang="ta"] .sign{font-family:var(--fs),"Alfa Slab One",serif;font-weight:800}
+html[lang="si"] h1,html[lang="ta"] h1{font-size:clamp(2.4rem,6vw,5.4rem);line-height:1.15;max-width:14ch}
+html[lang="si"] h2,html[lang="ta"] h2{font-size:clamp(1.8rem,3.8vw,3.1rem);line-height:1.25}
+html[lang="si"] .serif,html[lang="ta"] .serif{font-family:var(--fs),serif;font-style:normal;font-weight:800;font-size:.5em}
+html[lang="si"] .pc-nm,html[lang="ta"] .pc-nm{font-size:1.12rem;line-height:1.35}
+html[lang="si"] .ey,html[lang="ta"] .ey,html[lang="si"] .kick,html[lang="ta"] .kick,html[lang="si"] .pc-cat,html[lang="ta"] .pc-cat{letter-spacing:.02em}
+h1.swap{animation:swapIn .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes swapIn{from{opacity:0;transform:translateY(16px);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+.pc{animation:rise .55s backwards cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+/* ---------- language switch ---------- */
+.lang{position:relative;display:grid;grid-template-columns:repeat(3,1fr);background:rgba(0,0,0,.35);border:1px solid rgba(214,173,92,.35);border-radius:99px;padding:3px;backdrop-filter:blur(8px)}
+.lang button{position:relative;z-index:1;background:none;border:0;min-width:46px;min-height:38px;padding:0 10px;font:800 .8rem Manrope;color:#cfd3c7;cursor:pointer;border-radius:99px;transition:color .25s}
+.lang button[data-lang="si"]{font-family:"Noto Sans Sinhala",sans-serif}.lang button[data-lang="ta"]{font-family:"Noto Sans Tamil",sans-serif;font-size:.72rem}
+.lang button[aria-checked="true"]{color:#111}
+.lang i{position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px)/3);border-radius:99px;background:var(--gold);transition:transform .45s cubic-bezier(.5,1.6,.4,1)}
+.lang[data-active="si"] i{transform:translateX(100%)}.lang[data-active="ta"] i{transform:translateX(200%)}
+.tools{display:flex;align-items:center;gap:12px}
+/* ---------- status ---------- */
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.85rem;color:var(--lime,#9be38f);background:rgba(42,184,61,.14);padding:6px 14px;border-radius:99px;margin:0 0 6px}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;animation:pulse 2s infinite}
+.status.closed{color:#ff9c86;background:rgba(214,58,30,.14)}
+@keyframes pulse{50%{opacity:.35}}
+/* ---------- wholesale form ---------- */
+.wsg{display:grid;grid-template-columns:1fr 1.05fr;gap:50px;align-items:center}
+.ticks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;align-items:center;font-weight:600}
+.ticks svg{width:26px;height:26px;padding:5px;border-radius:50%;background:rgba(214,173,92,.16);color:var(--gold2);flex:none}
+.form{background:rgba(15,18,14,.92);backdrop-filter:blur(10px);border:1px solid rgba(214,173,92,.3);border-radius:24px;padding:28px;display:grid;gap:14px}
+.form h3{margin:0;font:400 1.4rem "Alfa Slab One"}
+.form .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form label{display:grid;gap:6px;font-size:.82rem;font-weight:700;color:#cfd3c7}
+.form input,.form select,.form textarea{width:100%;font:inherit;font-size:16px;color:var(--fg);background:#0a0c09;border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 13px}
+.form textarea{resize:vertical;min-height:84px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(214,173,92,.18)}
+.form .bad{border-color:#e0553a}
+.form .err{margin:0;color:#ff9c86;font-weight:700;font-size:.85rem}
+.form .fn{margin:0;color:var(--mute);font-size:.8rem;text-align:center}
+.form .btn{justify-content:center;width:100%}
+.ws .wsg{position:relative}
+body.reviews-real .rev em{display:none}
+@media(max-width:899px){.wsg{grid-template-columns:1fr;gap:30px}.tools .lang button{min-width:40px;padding:0 6px}.cartbtn [data-cart-total]{display:none}}
+@media(max-width:560px){.form{padding:20px}.form .row{grid-template-columns:1fr}.hd{gap:10px}.logo{height:50px}.cartbtn{padding:0 12px}}
+.sign{font-family:'Alfa Slab One',serif;color:var(--gold2)!important}
