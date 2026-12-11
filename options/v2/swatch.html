@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Option 4 · Colour of Flavour · Zony Spices</title>
+<link rel="icon" href="../../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e7;--ink:#15130f;--mute:#6b665c;--tint:#f6f1e7;
+--cart-bg:#fffdf8;--cart-fg:#15130f;--cart-mute:#6b665c;--cart-line:#e7e0d2;--cart-accent:#15130f;--cart-radius:14px;--cart-font:"Bricolage Grotesque",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--tint);color:var(--ink);font:16px/1.5 "Bricolage Grotesque",system-ui,sans-serif;-webkit-font-smoothing:antialiased;transition:background-color .8s ease;overflow-x:hidden}
+img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.w{width:min(1240px,100% - 32px);margin:auto}
+header{position:sticky;top:0;z-index:40;padding:12px 0}
+.hd{display:flex;align-items:center;justify-content:space-between;background:rgba(255,253,248,.8);backdrop-filter:blur(12px);border-radius:18px;padding:8px 8px 8px 10px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.hd img{height:40px;border-radius:9px}
+nav{display:flex;gap:4px}
+nav a{padding:8px 14px;border-radius:10px;font-weight:600;font-size:.92rem;display:flex;align-items:center;gap:8px}
+nav a i{width:12px;height:12px;border-radius:50%;background:var(--c)}
+nav a:hover{background:rgba(0,0,0,.06)}
+.cb{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--ink);color:#fff;font-weight:600}
+.cb [data-cart-count]{background:#fff;color:var(--ink);border-radius:8px;padding:0 7px;font-size:.8rem;font-weight:800}
+/* hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;min-height:calc(100svh - 80px);padding:20px 0 40px}
+.hero h1{font-weight:800;font-size:clamp(3.2rem,8.4vw,7.6rem);line-height:.88;letter-spacing:-.045em;margin:0 0 22px}
+.hero h1 .sw{display:inline-block;width:.8em;height:.62em;border-radius:.14em;vertical-align:baseline;margin:0 .1em;transform:translateY(.02em)}
+.hero p{font-size:1.1rem;color:var(--mute);margin:0 0 26px;max-width:24em}
+.btn{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 26px;border-radius:14px;background:var(--ink);color:#fff;font-weight:700}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+.fan{position:relative;height:min(520px,70vw)}
+.fan .s{position:absolute;left:50%;bottom:0;width:min(190px,30vw);aspect-ratio:.58;border-radius:14px;background:#fffdf8;box-shadow:0 18px 40px rgba(0,0,0,.14);transform-origin:50% 92%;transform:translateX(-50%) rotate(calc(var(--r)*1.3deg));transition:transform .6s cubic-bezier(.2,.9,.2,1.15);padding:8px;display:flex;flex-direction:column}
+.fan:hover .s{transform:translateX(-50%) rotate(calc(var(--r)*1.7deg))}
+.fan .s div{flex:1;border-radius:8px;background:var(--c);display:grid;place-items:center}
+.fan .s img{width:66%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid rgba(255,255,255,.85)}
+.fan .s b{font-size:.78rem;padding:8px 4px 2px;letter-spacing:.02em}
+.fan .s small{font-size:.66rem;color:var(--mute);padding:0 4px 4px}
+/* sections */
+.cat{padding:70px 0 40px}
+.cat h2{font-weight:800;font-size:clamp(2.4rem,6vw,4.6rem);letter-spacing:-.04em;line-height:.95;margin:0 0 30px;display:flex;align-items:center;gap:16px}
+.cat h2 i{width:.7em;height:.7em;border-radius:.16em;background:var(--c);flex:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:#fffdf8;border-radius:20px;padding:10px;box-shadow:0 2px 0 rgba(0,0,0,.04);display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.9,.2,1.2),box-shadow .35s}
+.card:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.chip{position:relative;height:190px;border-radius:13px;background:var(--c);overflow:hidden;display:grid;place-items:center}
+.chip img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid rgba(255,255,255,.9);transition:transform .6s}
+.card:hover .chip img{transform:rotate(14deg) scale(1.06)}
+.chip .hex{position:absolute;left:12px;bottom:10px;font-size:.72rem;font-weight:600;color:var(--on,#fff);opacity:.85;letter-spacing:.04em}
+.chip .bd{position:absolute;right:10px;top:10px;background:#fffdf8;font-size:.7rem;font-weight:800;border-radius:8px;padding:3px 8px}
+.bod{padding:12px 6px 4px;display:flex;flex-direction:column;gap:10px;flex:1}
+.bod .code{font-size:.72rem;color:var(--mute);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.bod b{font-size:1.2rem;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.szs{display:flex;gap:6px;flex-wrap:wrap}
+.szs button{border:1.5px solid #e2dacb;background:none;border-radius:10px;padding:5px 10px;font-size:.8rem;font-weight:600;min-height:34px}
+.szs button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}
+.ft{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
+.ft .pr{font-weight:800;font-size:1.1rem}
+.add{height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--c);color:var(--on,#fff);font-weight:700;display:inline-flex;align-items:center;gap:6px}
+.add:active{transform:scale(.95)}
+footer{padding:60px 0 50px}
+.big{font-weight:800;font-size:clamp(2.6rem,9vw,8rem);letter-spacing:-.05em;line-height:.9;margin:0 0 26px}
+.fl{display:flex;flex-wrap:wrap;gap:10px}
+.fl a{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border-radius:12px;background:#fffdf8;font-weight:600}
+@media (max-width:860px){nav{display:none}.hero{grid-template-columns:1fr;min-height:0;padding-top:30px}.fan{height:300px;margin-top:10px}.fan .s{width:120px}.grid{grid-template-columns:1fr 1fr;gap:10px}.chip{height:140px}.chip img{width:104px;height:104px}.bod b{font-size:1rem}.add{padding:0 12px;height:40px}.ft{flex-wrap:wrap;gap:8px}.add{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header class="w"><div class="hd"><a href="#"><img src="../../assets/img/logo-badge.png" alt="Zony Spices"></a><nav id="nav"></nav>
+<button class="cb" data-cart-open>Cart <span data-cart-count></span></button></div></header>
+<main>
+<section class="w hero" data-tint="#f6f1e7">
+  <div><h1>Taste in <span class="sw" style="background:#c8341c"></span>full <span class="sw" style="background:#e2a31b"></span><br>colour <span class="sw" style="background:#2f7d32"></span></h1>
+  <p>Spices, tea, dry fruits &amp; more from Mawanella. Pick a colour, add to cart.</p>
+  <a class="btn" href="#c0">Shop the palette ↓</a></div>
+  <div class="fan" id="fan" aria-hidden="true"></div>
+</section>
+<div id="cats"></div>
+</main>
+<footer class="w" data-tint="#f6f1e7"><p class="big">Zony Spices.<br>Where flavor begins.</p>
+<div class="fl" id="fl"></div></footer>
+<script src="../../assets/js/products.js"></script><script src="kit.js"></script><script src="../cart.js"></script>
+<script>
+(function(){
+var P=ZK.P;
+var COL={"chilli-powder":["#c8341c","Chilli Red"],"himalayan-salt":["#e7a9a0","Rock Pink","#3a1b16"],"tea-powder":["#5a3420","Ceylon Brew"],"green-tea":["#6f9a3a","Leaf Green"],"dry-fruits":["#a4562a","Harvest Amber"],"dried-mango":["#f0a91e","Mango Gold","#2b1b00"],"dried-kiwi":["#7fb03a","Kiwi Lime","#14210a"],"dried-strawberry":["#d8344f","Berry Red"],"cashews":["#c79a5b","Roast Cashew","#2b1a07"],"coconut-oil":["#e9e2cc","Coconut Milk","#2b2618"],"desiccated-coconut":["#f3efe4","Copra White","#2b2618"],"sambal":["#8e2a12","Sambal Ember"],"palmyra-sprout":["#b28a4a","Palmyra Tan"]};
+var TINT={spices:"#f7e3dc",tea:"#e3ecd6",dryfruits:"#f8e6c6",pantry:"#efe9db"};
+var CC={spices:"#c8341c",tea:"#2f7d32",dryfruits:"#e2a31b",pantry:"#bfae8a"};
+function c(p){return COL[p.id]||["#2f7d32",p.name.en]}
+document.getElementById('nav').innerHTML=ZK.C.map(function(k,i){return '<a href="#c'+i+'" style="--c:'+CC[k.id]+'"><i></i>'+ZK.esc(k.name.en.split(' ')[0])+'</a>'}).join('');
+var fanP=["chilli-powder","dried-mango","green-tea","himalayan-salt","sambal"].map(ZK.byId);
+document.getElementById('fan').innerHTML=fanP.map(function(p,i){var k=c(p);return '<div class="s" style="--r:'+((i-2)*12)+';--c:'+k[0]+';z-index:'+(i===2?5:5-Math.abs(i-2))+'"><div><img src="'+ZK.img(p.image)+'" alt=""></div><b>'+ZK.esc(k[1])+'</b><small>ZS-'+String(P.indexOf(p)+1).padStart(2,'0')+'</small></div>'}).join('');
+var n=0;
+document.getElementById('cats').innerHTML=ZK.C.map(function(k,ci){return '<section class="w cat" id="c'+ci+'" data-tint="'+TINT[k.id]+'"><h2 style="--c:'+CC[k.id]+'"><i></i>'+ZK.esc(k.name.en)+'</h2><div class="grid">'+
+ P.filter(function(p){return p.category===k.id}).map(function(p){var q=c(p),num=String(P.indexOf(p)+1).padStart(2,'0');
+ return '<article class="card" data-id="'+p.id+'" style="--c:'+q[0]+';--on:'+(q[2]||'#fff')+'"><div class="chip"><img loading="lazy" src="'+ZK.img(p.image)+'" alt=""><span class="hex">'+q[0].toUpperCase()+'</span>'+(p.badge?'<span class="bd">'+ZK.esc(p.badge)+'</span>':'')+'</div>'+
+ '<div class="bod"><span class="code">ZS-'+num+' · '+ZK.esc(q[1])+'</span><b>'+ZK.esc(p.name.en)+'</b>'+
+ (p.variants.length>1?'<div class="szs">'+p.variants.map(function(v,j){return '<button data-v="'+j+'" aria-pressed="'+(j===0)+'">'+ZK.esc(v.size)+'</button>'}).join('')+'</div>':'<div class="szs"><button aria-pressed="true" data-v="0">'+ZK.esc(p.variants[0].size)+'</button></div>')+
+ '<div class="ft"><span class="pr">'+ZK.lkr(p.variants[0].price)+'</span><button class="add">'+ZK.ico.plus+'Add</button></div></div></article>'}).join('')+'</div></section>'}).join('');
+document.getElementById('cats').addEventListener('click',function(e){var card=e.target.closest('.card');if(!card)return;var p=ZK.byId(card.dataset.id);
+ var v=e.target.closest('[data-v]');if(v){[].forEach.call(card.querySelectorAll('[data-v]'),function(b){b.setAttribute('aria-pressed',b===v)});card.querySelector('.pr').textContent=ZK.lkr(p.variants[+v.dataset.v].price)}
+ if(e.target.closest('.add')){var s=card.querySelector('[data-v][aria-pressed=true]');ZonyCart.add(p.id,s?+s.dataset.v:0,1)}});
+var fl=document.getElementById('fl');fl.innerHTML='<a href="'+ZK.wa+'" target="_blank" rel="noopener">'+ZK.ico.wa+ZK.S.phoneDisplay+'</a><a href="'+ZK.map+'" target="_blank" rel="noopener">'+ZK.ico.pin+'Cargills Food City, Mawanella</a><a>Open 9 AM – 11 PM</a>';
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)document.body.style.setProperty('--tint',e.target.dataset.tint)})},{rootMargin:'-45% 0px -45% 0px'});
+[].forEach.call(document.querySelectorAll('[data-tint]'),function(s){io.observe(s)});
+})();
+</script>
+</body></html>

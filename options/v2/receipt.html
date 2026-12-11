@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Option 3 · The Shop Bill · Zony Spices</title>
+<link rel="icon" href="../../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f1ebde;--paper2:#e8e0cf;--ink:#191814;--mute:#6f685a;--red:#c8341c;--g:#1d8a2b;
+--cart-bg:#f7f2e7;--cart-fg:#191814;--cart-mute:#6f685a;--cart-line:#d8cfbd;--cart-accent:#191814;--cart-radius:4px;--cart-font:"IBM Plex Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "IBM Plex Mono",ui-monospace,monospace;-webkit-font-smoothing:antialiased;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.25 0 0 0 0 0.15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{display:block;max-width:100%}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px dashed var(--red);outline-offset:3px}
+.w{width:min(1180px,100% - 32px);margin:auto}
+.rule{border:0;border-top:2px dashed var(--ink);margin:0;opacity:.8}
+.dbl{border:0;border-top:4px double var(--ink);margin:0}
+/* masthead */
+header{padding:18px 0 0}
+.mh{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;padding-bottom:12px}
+.mh img{height:42px;border-radius:8px}
+.mh button{border:2px solid var(--ink);background:none;padding:8px 12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;display:inline-flex;gap:8px;align-items:center}
+.mh button:hover{background:var(--ink);color:var(--paper)}
+.hero{position:relative;padding:34px 0 26px;text-align:center}
+.hero h1{font:400 clamp(4rem,15vw,12.5rem)/.82 Anton,Impact,sans-serif;margin:0;letter-spacing:-.01em;text-transform:uppercase}
+.hero h1 span{color:var(--g)}
+.hero p{margin:14px 0 0;text-transform:uppercase;letter-spacing:.24em;font-size:.82rem}
+.stamp{position:absolute;right:2%;top:8px;width:150px;height:150px;color:var(--red);transform:rotate(-14deg);opacity:.9;mix-blend-mode:multiply}
+.stamp svg{width:100%;height:100%;animation:sp 26s linear infinite}
+.stamp b{position:absolute;inset:0;display:grid;place-items:center;font:400 1.5rem/1 Anton;text-align:center}
+@keyframes sp{to{transform:rotate(360deg)}}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.meta div{padding:10px 0;border-right:1px dashed var(--mute)}.meta div:last-child{border:0}
+.meta div{padding-left:12px}.meta div:first-child{padding-left:0}
+.meta b{display:block;font-size:.95rem;letter-spacing:0}
+/* body */
+.lay{display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:start;padding:34px 0 80px}
+.cats{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.cats button{border:1.5px solid var(--ink);background:none;padding:6px 12px;font-size:.8rem;font-weight:600;text-transform:uppercase}
+.cats button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.grp{margin:0 0 34px}
+.grp h2{font:400 2rem/1 Anton,sans-serif;text-transform:uppercase;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+.grp h2 small{font:500 .75rem "IBM Plex Mono";color:var(--mute)}
+.th{display:grid;grid-template-columns:56px 1fr auto 96px 88px;gap:14px;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mute);padding:6px 0}
+.ln{display:grid;grid-template-columns:56px 1fr auto 96px 88px;gap:14px;align-items:center;padding:10px 0;border-bottom:1px dashed #bdb3a0;transition:background .2s}
+.ln:hover{background:rgba(255,255,255,.35)}
+.ln img{width:56px;height:56px;object-fit:cover;filter:grayscale(1) contrast(1.15);transition:filter .3s;border:1.5px solid var(--ink)}
+.ln:hover img{filter:none}
+.ln .nm{font-weight:700;text-transform:uppercase;font-size:.92rem;line-height:1.2}
+.ln .nm small{display:block;font-weight:500;color:var(--red);font-size:.7rem;letter-spacing:.08em}
+.ln select{font:inherit;font-size:.82rem;border:1.5px solid var(--ink);background:transparent;padding:6px 6px;max-width:160px;border-radius:0}
+.ln .pr{text-align:right;font-weight:700;white-space:nowrap}
+.ln .ad{border:2px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:700;padding:8px 0;text-transform:uppercase;font-size:.78rem;letter-spacing:.06em;transition:transform .12s}
+.ln .ad:hover{background:var(--g);border-color:var(--g)}.ln .ad:active{transform:translateY(2px)}
+/* receipt */
+.bill{position:sticky;top:20px;background:#fbf8f1;padding:26px 22px 30px;box-shadow:0 18px 40px rgba(60,45,20,.18);font-size:.85rem;
+  -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/16px 100%,conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) 50%/16px 100%;-webkit-mask-composite:source-in;mask-composite:intersect;
+  transform:rotate(.6deg)}
+.bill .c{text-align:center}
+.bill h3{font:400 1.6rem/1 Anton;margin:4px 0 2px;text-transform:uppercase}
+.bill .sm{font-size:.72rem;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.bl{display:flex;justify-content:space-between;gap:10px;padding:4px 0}
+.bl span:first-child{flex:1;overflow:hidden}
+.bl i{font-style:normal;color:var(--mute)}
+.tot{font:400 1.7rem/1 Anton;display:flex;justify-content:space-between;padding:10px 0 4px}
+.empty{text-align:center;color:var(--mute);padding:18px 0}
+.go{width:100%;margin-top:14px;border:0;background:var(--g);color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:14px;display:flex;gap:8px;align-items:center;justify-content:center}
+.go:hover{background:#156d20}
+.bar{height:46px;margin:16px auto 4px;width:80%;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 9px,var(--ink) 9px 12px,transparent 12px 13px)}
+.thx{text-align:center;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+.mob{display:none}
+footer{padding:20px 0 40px;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:900px){
+  .lay{grid-template-columns:1fr}.bill{display:none}
+  .meta{grid-template-columns:1fr 1fr}.meta div:nth-child(2){border:0}.meta div:nth-child(3){padding-left:0}
+  .th{display:none}
+  .ln{grid-template-columns:64px 1fr auto;grid-template-areas:"i n p" "i s a";row-gap:8px;column-gap:12px}
+  .ln img{grid-area:i;width:64px;height:64px}.ln .nm{grid-area:n}.ln select{grid-area:s;max-width:none;width:100%}.ln .pr{grid-area:p}.ln .ad{grid-area:a;padding:7px 12px}
+  .stamp{width:96px;height:96px;right:-6px;top:-4px}.stamp b{font-size:1rem}
+  .mob{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--ink);color:var(--paper);padding:12px 12px 12px 16px;border:0;font-weight:700;text-transform:uppercase;letter-spacing:.05em;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+  .mob[hidden]{display:none}
+  .mob span.b{background:var(--g);color:#fff;padding:8px 12px}
+  body{padding-bottom:80px}
+}
+@media (max-width:600px){.hide-s{display:none}}
+@media (prefers-reduced-motion:reduce){.stamp svg{animation:none}}
+</style></head>
+<body>
+<header class="w">
+  <div class="mh"><img src="../../assets/img/logo-badge.png" alt="Zony Spices"><span class="hide-s">Retail &amp; Wholesale · Est. by Nazlan</span>
+  <button data-cart-open aria-label="Open cart">Bill <span data-cart-count></span></button></div>
+  <hr class="dbl">
+  <div class="hero">
+    <div class="stamp" aria-hidden="true"><svg viewBox="0 0 100 100"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="50" r="29" fill="none" stroke="currentColor" stroke-width="1.2"/><text font-family="IBM Plex Mono" font-weight="700" font-size="8.6" fill="currentColor" letter-spacing="1.2"><textPath href="#c">PURE TASTE • PREMIUM QUALITY • FRESH •</textPath></text></svg><b>100%<br>PURE</b></div>
+    <h1>Zony<br><span>Spices</span></h1>
+    <p>Where flavor begins</p>
+  </div>
+  <hr class="rule">
+  <div class="meta"><div>Store<b>Mawanella</b></div><div>Open<b>9 AM – 11 PM</b></div><div>Delivery<b>Islandwide</b></div><div>Call<b>077 909 9824</b></div></div>
+  <hr class="dbl">
+</header>
+
+<main class="w lay">
+  <div><div class="cats" id="cats" role="group" aria-label="Filter"></div><div id="list"></div></div>
+  <aside class="bill" aria-label="Your bill">
+    <div class="c"><div class="sm">Zony Spices · Mawanella</div><h3>Your Bill</h3><div class="sm" id="dt"></div></div>
+    <p style="margin:10px 0"><hr class="rule"></p>
+    <div id="lines"></div>
+    <hr class="rule">
+    <div class="tot"><span>Total</span><span data-cart-total>LKR 0</span></div>
+    <div class="sm">+ delivery, confirmed on WhatsApp</div>
+    <button class="go" data-cart-open>Checkout on WhatsApp →</button>
+    <div class="bar" aria-hidden="true"></div>
+    <div class="thx">Thank you · Come again</div>
+  </aside>
+</main>
+
+<footer class="w"><span>© Zony Spices</span><a href="https://maps.google.com/?q=Cargills+Food+City+Mawanella" target="_blank" rel="noopener">In front of Cargills Food City, Mawanella</a><a href="mailto:zonyspice@gmail.com">zonyspice@gmail.com</a></footer>
+
+<button class="mob" data-cart-open data-cart-bar hidden><span><span data-cart-count></span> items · <span data-cart-total></span></span><span class="b">Checkout →</span></button>
+
+<script src="../../assets/js/products.js"></script><script src="kit.js"></script><script src="../cart.js"></script>
+<script>
+(function(){
+var P=ZK.P,filt='all';
+var cats=document.getElementById('cats');
+cats.innerHTML='<button data-c="all" aria-pressed="true">All</button>'+ZK.C.map(function(c){return '<button data-c="'+c.id+'" aria-pressed="false">'+ZK.esc(c.name.en)+'</button>'}).join('');
+function list(){var n=0;document.getElementById('list').innerHTML=ZK.C.filter(function(c){return filt==='all'||filt===c.id}).map(function(c){
+  var ps=P.filter(function(p){return p.category===c.id});
+  return '<section class="grp"><h2>'+ZK.esc(c.name.en)+'<small>'+ps.length+' items</small></h2><hr class="rule"><div class="th"><span></span><span>Item</span><span>Size</span><span style="text-align:right">LKR</span><span></span></div>'+
+  ps.map(function(p){n++;return '<div class="ln" data-id="'+p.id+'"><img loading="lazy" src="'+ZK.img(p.image)+'" alt=""><div class="nm">'+(p.badge?'<small>★ '+ZK.esc(p.badge)+'</small>':'<small>#'+String(n).padStart(3,'0')+'</small>')+ZK.esc(p.name.en)+'</div>'+
+  '<select aria-label="Size for '+ZK.esc(p.name.en)+'">'+p.variants.map(function(v,j){return '<option value="'+j+'">'+ZK.esc(v.size)+'</option>'}).join('')+'</select>'+
+  '<div class="pr">'+Number(p.variants[0].price).toLocaleString('en-LK')+'.00</div><button class="ad">+ Add</button></div>'}).join('')+'</section>'}).join('');}
+list();
+cats.addEventListener('click',function(e){var b=e.target.closest('[data-c]');if(!b)return;filt=b.dataset.c;[].forEach.call(cats.children,function(x){x.setAttribute('aria-pressed',x===b)});list();});
+var L=document.getElementById('list');
+L.addEventListener('change',function(e){var r=e.target.closest('.ln');if(!r)return;var p=ZK.byId(r.dataset.id);r.querySelector('.pr').textContent=Number(p.variants[e.target.value].price).toLocaleString('en-LK')+'.00'});
+L.addEventListener('click',function(e){if(!e.target.closest('.ad'))return;var r=e.target.closest('.ln');ZonyCart.add(r.dataset.id,+r.querySelector('select').value,1)});
+var d=new Date();document.getElementById('dt').textContent=d.toLocaleDateString('en-GB')+' · '+d.toTimeString().slice(0,5);
+function bill(){var ls=[];try{ls=JSON.parse(localStorage.getItem('zony-cart-v1'))||[]}catch(e){}
+  document.getElementById('lines').innerHTML=ls.length?ls.map(function(l){var p=ZK.byId(l.id);if(!p||!p.variants[l.vi])return'';var v=p.variants[l.vi];return '<div class="bl"><span>'+ZK.esc(p.name.en)+' <i>'+ZK.esc(v.size)+'</i><br><i>'+l.qty+' × '+Number(v.price).toLocaleString('en-LK')+'</i></span><span>'+Number(v.price*l.qty).toLocaleString('en-LK')+'</span></div>'}).join(''):'<div class="empty">— nothing yet —<br>add items from the list</div>';}
+bill();
+new MutationObserver(bill).observe(document.querySelector('[data-cart-total]'),{childList:true,characterData:true,subtree:true});
+})();
+</script>
+</body></html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Option 5 · The Spice Cabinet · Zony Spices</title>
+<link rel="icon" href="../../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--wall:#1a120c;--wood:#6b4426;--wood2:#3e2614;--brass:#c9a25a;--brass2:#f1d590;--fg:#f4ead8;--mute:#bba98d;--g:#22a033;
+--cart-bg:#21170f;--cart-fg:#f4ead8;--cart-mute:#bba98d;--cart-line:rgba(201,162,90,.25);--cart-accent:#22a033;--cart-font:Manrope,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);font:16px/1.5 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(1200px 600px at 50% -10%,rgba(241,213,144,.16),transparent 60%),repeating-linear-gradient(90deg,#1d140d 0 120px,#1a110b 120px 122px,#1c130c 122px 240px),var(--wall)}
+img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--brass2);outline-offset:4px}
+.w{width:min(1160px,100% - 28px);margin:auto}
+header{padding:16px 0}
+.hd{display:flex;align-items:center;justify-content:space-between}
+.hd img{height:46px;border-radius:10px}
+.cb{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 18px;border-radius:99px;border:1px solid var(--brass);background:linear-gradient(180deg,rgba(241,213,144,.12),transparent);color:var(--brass2);font-weight:700}
+.cb [data-cart-count]{background:var(--brass);color:#1a120c;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.75rem;padding:0 6px}
+/* sign */
+.sign{text-align:center;padding:40px 0 30px}
+.sign .lamp{width:2px;height:40px;background:linear-gradient(var(--brass),transparent);margin:0 auto}
+.plaque{display:inline-block;padding:18px 40px 20px;border-radius:14px;background:linear-gradient(160deg,#e9c97f,#b88a3e 45%,#f3dc9c 55%,#a87a32);color:#2a1a0b;box-shadow:0 18px 40px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(0,0,0,.2);position:relative}
+.plaque::before,.plaque::after{content:"";position:absolute;top:50%;width:9px;height:9px;margin-top:-4px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff6d8,#7a5520)}
+.plaque::before{left:12px}.plaque::after{right:12px}
+.plaque h1{font:700 clamp(2rem,6vw,3.6rem)/1 "Cormorant SC",serif;margin:0;letter-spacing:.04em;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+.plaque p{margin:2px 0 0;font:italic 500 1.1rem "Cormorant Garamond",serif}
+.sign small{display:block;margin-top:18px;color:var(--mute);letter-spacing:.12em;text-transform:uppercase;font-size:.72rem}
+/* cabinet */
+.cab{padding:0 0 60px;border-radius:18px;background:linear-gradient(180deg,#2a1b10,#20150c);border:10px solid var(--wood2);box-shadow:inset 0 0 80px rgba(0,0,0,.7),0 30px 60px rgba(0,0,0,.5);padding:20px 18px 10px}
+.rows{--H:290px;display:flex;flex-wrap:wrap;justify-content:center;column-gap:26px;padding:0 6px;
+  background:repeating-linear-gradient(180deg,transparent 0 calc(var(--H) - 24px),#9a6a3d calc(var(--H) - 24px),#6b4426 calc(var(--H) - 16px),#3e2614 calc(var(--H) - 2px),rgba(0,0,0,.6) calc(var(--H) - 2px) var(--H))}
+.rows>*,.rows>.jar{height:var(--H);padding-bottom:30px;display:flex;flex-direction:column;justify-content:flex-end}
+.bk{width:46px;align-items:center}
+.bk span{writing-mode:vertical-rl;transform:rotate(180deg);padding:14px 6px;border-radius:4px;margin-bottom:6px;background:linear-gradient(90deg,#b88a3e,#f1d590 50%,#a87a32);color:#2a1a0b;font:700 1rem "Cormorant SC",serif;letter-spacing:.08em;white-space:nowrap;box-shadow:0 6px 12px rgba(0,0,0,.45)}
+.jar{flex:none;width:150px;background:none;border:0;padding:0;text-align:center;position:relative;transition:transform .35s cubic-bezier(.2,.9,.2,1.2)}
+.jar:hover{transform:translateY(-8px)}
+.lid{width:96px;height:18px;margin:0 auto;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,#f1d590,#b88a3e 60%,#8a6427);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25);transition:transform .35s}
+.jar:hover .lid{transform:translateY(-6px) rotate(-6deg)}
+.neck{width:84px;height:8px;margin:0 auto;background:rgba(255,255,255,.18)}
+.glass{width:132px;height:150px;margin:0 auto;border-radius:22px 22px 16px 16px;position:relative;overflow:hidden;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 0 20px rgba(255,255,255,.08)}
+.glass img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:cover;border-radius:16px 16px 12px 12px;filter:saturate(1.1)}
+.glass::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 18%,rgba(255,255,255,.35) 24%,transparent 32%,transparent 70%,rgba(255,255,255,.12) 76%,transparent 82%);pointer-events:none}
+.tagl{position:absolute;right:-2px;top:var(--tt,80px);z-index:2;transform-origin:top left;transform:rotate(8deg);transition:transform .5s cubic-bezier(.2,.9,.2,1.4)}
+.jar:hover .tagl{transform:rotate(-4deg)}
+.tagl span{display:block;background:#efe2c4;color:#3a2412;font:800 .74rem Manrope;padding:4px 8px 4px 12px;border-radius:2px 6px 6px 2px;clip-path:polygon(8px 0,100% 0,100% 100%,8px 100%,0 50%);box-shadow:0 3px 6px rgba(0,0,0,.4)}
+.jar b{display:block;margin:10px 0 8px;min-height:2.3em;font:700 1.05rem/1.15 "Cormorant SC",serif;letter-spacing:.02em;color:var(--fg)}
+.jar .bd{position:absolute;left:4px;top:var(--bt,74px);z-index:2;background:var(--g);color:#fff;font-size:.62rem;font-weight:800;padding:2px 6px;border-radius:4px;text-transform:uppercase;letter-spacing:.05em}
+.hint{text-align:center;color:var(--mute);font:italic 500 1.1rem "Cormorant Garamond",serif;margin:30px 0 0}
+/* sheet */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .3s;z-index:80}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:81;left:50%;bottom:0;width:min(760px,100%);transform:translate(-50%,105%);transition:transform .45s cubic-bezier(.2,.9,.2,1);background:linear-gradient(180deg,#2a1c11,#1d140c);border:1px solid rgba(201,162,90,.35);border-bottom:0;border-radius:24px 24px 0 0;padding:22px 22px calc(22px + env(safe-area-inset-bottom));display:grid;grid-template-columns:260px 1fr;gap:24px;box-shadow:0 -30px 60px rgba(0,0,0,.6)}
+.sheet.on{transform:translate(-50%,0)}
+.sheet .ph{border-radius:16px;overflow:hidden;border:1px solid rgba(201,162,90,.3)}
+.sheet .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sheet .k{color:var(--brass);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.sheet h2{font:700 2.2rem/1 "Cormorant SC",serif;margin:6px 0 14px}
+.sheet .pr{font-size:1.5rem;font-weight:800;margin:0 0 14px}
+.szs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.szs button{border:1px solid rgba(201,162,90,.45);background:none;border-radius:99px;padding:8px 14px;font-size:.88rem;font-weight:600;min-height:40px}
+.szs button[aria-pressed=true]{background:var(--brass);color:#1a120c;border-color:var(--brass)}
+.qty{display:inline-flex;align-items:center;border:1px solid rgba(201,162,90,.45);border-radius:99px;margin-right:10px}
+.qty button{width:44px;height:48px;background:none;border:0;font-size:1.2rem}
+.qty span{min-width:26px;text-align:center;font-weight:800}
+.go{height:50px;padding:0 24px;border-radius:99px;border:0;background:var(--g);color:#fff;font-weight:800;display:inline-flex;gap:8px;align-items:center}
+.go:hover{background:#2bb53c}
+.x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(201,162,90,.4);background:none;font-size:1.3rem;line-height:1}
+.pd{margin:18px 0 0;color:var(--mute);font-size:.85rem}
+footer{padding:30px 0 50px;color:var(--mute);font-size:.88rem;display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center}
+footer a{display:inline-flex;gap:8px;align-items:center}footer a:hover{color:var(--brass2)}
+@media (max-width:640px){.cab{border-width:6px;padding:14px 8px 6px}.rows{--H:240px;column-gap:0;padding:0;background:none}.jar{width:33.33%;padding:0 3px 24px!important;background:linear-gradient(180deg,#9a6a3d,#6b4426 33%,#3e2614 92%,rgba(0,0,0,.6)) bottom/100% 24px no-repeat}.jar:hover{transform:none}.rows>*{height:auto}.jar{--tt:60px;--bt:56px}.jar b{min-height:2.4em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.tagl span{font-size:.66rem}.glass{width:96px;height:112px}.lid{width:70px}.neck{width:60px}.jar b{font-size:.92rem}.bk{width:100%;height:auto!important;padding:6px 0 10px!important}.bk span{writing-mode:horizontal-tb;transform:none;padding:4px 16px}
+ .sheet{grid-template-columns:1fr;gap:14px;max-height:92svh;overflow:auto}.sheet .ph img{aspect-ratio:16/10}.sheet h2{font-size:1.8rem}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header class="w hd"><img src="../../assets/img/logo-badge.png" alt="Zony Spices"><button class="cb" data-cart-open>Basket <span data-cart-count></span></button></header>
+<main class="w">
+  <div class="sign"><div class="lamp"></div><div class="plaque"><h1>The Spice Cabinet</h1><p>where flavor begins</p></div><small>Mawanella · since the family’s first jar</small></div>
+  <div class="cab" id="cab"></div>
+  <p class="hint">Tap a jar to open it</p>
+</main>
+<footer class="w" id="ft"></footer>
+
+<div class="ov" id="ov"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-t" tabindex="-1"></div>
+
+<script src="../../assets/js/products.js"></script><script src="kit.js"></script><script src="../cart.js"></script>
+<script>
+(function(){
+var P=ZK.P,cab=document.getElementById('cab'),sh=document.getElementById('sheet'),ov=document.getElementById('ov'),cur=null,vi=0,q=1,last;
+cab.innerHTML='<div class="rows">'+ZK.C.map(function(c){return '<div class="bk"><span>'+ZK.esc(c.name.en)+'</span></div>'+P.filter(function(p){return p.category===c.id}).map(function(p){
+ return '<button class="jar" data-id="'+p.id+'" aria-label="'+ZK.esc(p.name.en)+', from '+ZK.lkr(ZK.from(p))+'">'+(p.badge?'<span class="bd">'+ZK.esc(p.badge)+'</span>':'')+'<div class="lid"></div><div class="neck"></div><div class="glass"><img loading="lazy" src="'+ZK.img(p.image)+'" alt=""></div><span class="tagl"><span>'+ZK.lkr(ZK.from(p))+'</span></span><b>'+ZK.esc(p.name.en)+'</b></button>'}).join('')+
+ ''}).join('')+'</div>';
+function draw(){var p=cur;sh.innerHTML='<button class="x" data-x aria-label="Close">×</button><div class="ph"><img src="'+ZK.img(p.poster)+'" alt=""></div><div><div class="k">'+ZK.esc(ZK.cat(p.category))+'</div><h2 id="sh-t">'+ZK.esc(p.name.en)+'</h2><p class="pr">'+ZK.lkr(p.variants[vi].price*q)+'</p>'+
+ '<div class="szs">'+p.variants.map(function(v,j){return '<button data-v="'+j+'" aria-pressed="'+(j===vi)+'">'+ZK.esc(v.size)+'</button>'}).join('')+'</div>'+
+ '<div><span class="qty"><button data-q="-1" aria-label="Less">−</button><span>'+q+'</span><button data-q="1" aria-label="More">+</button></span><button class="go" data-add>'+ZK.ico.bag+'Add to basket</button></div>'+
+ '<p class="pd">'+ZK.esc(p.desc.en)+'</p></div>';}
+function open(id){last=document.activeElement;cur=ZK.byId(id);vi=0;q=1;draw();sh.classList.add('on');ov.classList.add('on');document.body.style.overflow='hidden';setTimeout(function(){sh.querySelector('[data-x]').focus()},60)}
+function close(){sh.classList.remove('on');ov.classList.remove('on');document.body.style.overflow='';last&&last.focus()}
+cab.addEventListener('click',function(e){var j=e.target.closest('.jar');if(j)open(j.dataset.id)});
+ov.addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sh.classList.contains('on'))close()});
+sh.addEventListener('click',function(e){if(e.target.closest('[data-x]'))return close();var v=e.target.closest('[data-v]');if(v){vi=+v.dataset.v;draw()}
+ var d=e.target.closest('[data-q]');if(d){q=Math.max(1,Math.min(99,q+ +d.dataset.q));draw()}
+ if(e.target.closest('[data-add]')){ZonyCart.add(cur.id,vi,q);close()}});
+document.getElementById('ft').innerHTML='<a href="'+ZK.wa+'" target="_blank" rel="noopener">'+ZK.ico.wa+ZK.S.phoneDisplay+'</a><a href="'+ZK.map+'" target="_blank" rel="noopener">'+ZK.ico.pin+'In front of Cargills Food City, Mawanella</a><span>Open 9 AM – 11 PM · Islandwide delivery</span>';
+})();
+</script>
+</body></html>
