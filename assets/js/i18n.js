@@ -6,6 +6,10 @@
 
 window.ZONY_I18N = {
   en: {
+    "wholesale.short": "For shops, hotels & restaurants.",
+    "story.short": "A family business, taken to the next generation by founder Nazlan.",
+    "shop.noteShort": "Sample prices.",
+    "hero.short": "Spices, dry fruits & nuts. Delivered islandwide.",
     "hero.script": "pure taste, premium quality",
     "hero.sub2": "Hand-picked spices, sun-dried fruits, roasted nuts and pure coconut oil. Fill your cart and send the whole order to us on WhatsApp.",
     "hero.cta1": "Shop the collection",
@@ -87,7 +91,7 @@ window.ZONY_I18N = {
     "badge.Gift pick": "Gift pick",
 
     "wholesale.kicker": "For shops, hotels & restaurants",
-    "wholesale.title": "Buying in bulk? Let's talk.",
+    "wholesale.title": "Wholesale",
     "wholesale.body": "We supply spices, dry fruits, nuts and coconut products to businesses across Sri Lanka, with steady stock and fair wholesale rates.",
     "wholesale.p1": "Wholesale pricing on bulk orders",
     "wholesale.p2": "The same quality, batch after batch",
@@ -148,6 +152,10 @@ window.ZONY_I18N = {
   },
 
   si: {
+    "wholesale.short": "කඩ, හෝටල් සහ අවන්හල් සඳහා.",
+    "story.short": "නිර්මාතෘ නස්ලාන් ඊළඟ පරම්පරාවට ගෙන ගිය පවුලේ ව්‍යාපාරයක්.",
+    "shop.noteShort": "නියැදි මිල ගණන්.",
+    "hero.short": "කුළුබඩු, වියළි පලතුරු සහ ඇට වර්ග. දිවයින පුරා ගෙන්වා දෙනවා.",
     "hero.script": "පිරිසිදු රසය, උසස් ගුණාත්මකභාවය",
     "hero.sub2": "තෝරාගත් කුළුබඩු, හිරු එළියේ වියළූ පලතුරු, බැදපු ඇට වර්ග සහ පිරිසිදු පොල්තෙල්. ඔබේ කරත්තය පුරවා සම්පූර්ණ ඇණවුම WhatsApp හරහා අපට එවන්න.",
     "hero.cta1": "එකතුව බලන්න",
@@ -229,7 +237,7 @@ window.ZONY_I18N = {
     "badge.Gift pick": "තෑග්ගට සුදුසුයි",
 
     "wholesale.kicker": "කඩ, හෝටල් සහ අවන්හල් සඳහා",
-    "wholesale.title": "තොග වශයෙන් ගන්නවාද? අපිත් එක්ක කතා කරන්න.",
+    "wholesale.title": "තොග",
     "wholesale.body": "අපි ශ්‍රී ලංකාව පුරා ව්‍යාපාරවලට කුළුබඩු, වියළි පලතුරු, ඇට වර්ග සහ පොල් නිෂ්පාදන ස්ථාවර තොග සහ සාධාරණ තොග මිලට සපයනවා.",
     "wholesale.p1": "තොග ඇණවුම්වලට තොග මිල",
     "wholesale.p2": "හැම වතාවෙම එකම ගුණාත්මකභාවය",
@@ -290,6 +298,10 @@ window.ZONY_I18N = {
   },
 
   ta: {
+    "wholesale.short": "கடைகள், ஹோட்டல்கள் & உணவகங்களுக்கு.",
+    "story.short": "நிறுவனர் நஸ்லான் அடுத்த தலைமுறைக்குக் கொண்டு சென்ற குடும்ப வணிகம்.",
+    "shop.noteShort": "மாதிரி விலைகள்.",
+    "hero.short": "மசாலா, உலர் பழங்கள் & கொட்டைகள். நாடு முழுவதும் டெலிவரி.",
     "hero.script": "தூய சுவை, உயர் தரம்",
     "hero.sub2": "தேர்ந்தெடுத்த மசாலா, வெயிலில் உலர்த்திய பழங்கள், வறுத்த கொட்டைகள் மற்றும் தூய தேங்காய் எண்ணெய். உங்கள் கூடையை நிரப்பி முழு ஆர்டரையும் WhatsApp மூலம் அனுப்புங்கள்.",
     "hero.cta1": "தொகுப்பைப் பார்க்க",
@@ -371,7 +383,7 @@ window.ZONY_I18N = {
     "badge.Gift pick": "பரிசுக்கு ஏற்றது",
 
     "wholesale.kicker": "கடைகள், ஹோட்டல்கள் & உணவகங்களுக்கு",
-    "wholesale.title": "மொத்தமாக வாங்குகிறீர்களா? பேசலாம்.",
+    "wholesale.title": "மொத்த விற்பனை",
     "wholesale.body": "இலங்கை முழுவதும் உள்ள வணிகங்களுக்கு மசாலா, உலர் பழங்கள், கொட்டைகள் மற்றும் தேங்காய்ப் பொருட்களை நிலையான இருப்புடனும் நியாயமான மொத்த விலையிலும் வழங்குகிறோம்.",
     "wholesale.p1": "மொத்த ஆர்டர்களுக்கு மொத்த விலை",
     "wholesale.p2": "ஒவ்வொரு முறையும் அதே தரம்",

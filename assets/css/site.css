@@ -172,3 +172,4 @@ body.reviews-real .rev em{display:none}
 @media(max-width:899px){.wsg{grid-template-columns:1fr;gap:30px}.tools .lang button{min-width:40px;padding:0 6px}.cartbtn [data-cart-total]{display:none}}
 @media(max-width:560px){.form{padding:20px}.form .row{grid-template-columns:1fr}.hd{gap:10px}.logo{height:50px}.cartbtn{padding:0 12px}}
 .sign{font-family:'Alfa Slab One',serif;color:var(--gold2)!important}
+.pc-ds{display:none!important}.promise span{display:none}.promise b{margin:0}.lead{margin-bottom:26px}

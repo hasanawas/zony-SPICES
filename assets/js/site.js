@@ -101,8 +101,8 @@
     $("#formError").hidden = ok;
     if (!ok) { $(".bad", f).focus(); return; }
     var g = function (n) { return f.elements[n].value.trim(); };
-    window.open(wa("Hi Zony Spices! WHOLESALE ENQUIRY\n\nBusiness: " + g("business") + "\nType: " + g("type") + "\nContact: " + g("name") + "\nPhone: " + g("phone") +
-      (g("city") ? "\nCity: " + g("city") : "") + "\nFrequency: " + g("freq") + "\n\nProducts & quantities:\n" + g("needs") + "\n\n(Sent from the Zony Spices website)"), "_blank", "noopener");
+    window.open(wa("Hi Zony Spices! WHOLESALE ENQUIRY\n\nBusiness: " + g("business") + "\nContact: " + g("name") + "\nPhone: " + g("phone") +
+      (g("city") ? "\nCity: " + g("city") : "") + "\n\nProducts & quantities:\n" + g("needs") + "\n\n(Sent from the Zony Spices website)"), "_blank", "noopener");
   });
   $("#bulkForm").addEventListener("input", function (e) { if (e.target.value.trim()) e.target.classList.remove("bad"); });
 
