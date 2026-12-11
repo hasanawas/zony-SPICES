@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Option C · Fresh Grocer · Zony Spices</title>
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f4;--card:#fff;--fg:#0f1a12;--mute:#5d6b61;--line:#e3e9e4;--g:#15803d;--g2:#166534;--gl:#e7f5ec;--y:#facc15;
+--cart-bg:#fff;--cart-fg:#0f1a12;--cart-mute:#5d6b61;--cart-line:#e3e9e4;--cart-accent:#15803d;--cart-font:"Plus Jakarta Sans",sans-serif;--cart-radius:14px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}[hidden]{display:none!important}
+.w{width:min(1200px,100% - 28px);margin:auto}:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.ic{width:20px;height:20px;flex:none}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;height:68px}
+.hd img{height:46px;border-radius:12px}
+.loc{font-size:.76rem;color:var(--mute);line-height:1.25}.loc b{display:block;color:var(--fg);font-size:.9rem}
+.srch{flex:1;max-width:520px;margin-left:auto;display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:14px;padding:0 14px;min-height:46px}
+.srch input{flex:1;border:0;background:none;font:inherit;font-size:16px;outline:0;color:inherit}.srch .ic{color:var(--mute)}
+.cartbtn{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border-radius:14px;background:var(--g);color:#fff;border:0;font:700 .92rem "Plus Jakarta Sans";cursor:pointer}
+.cartbtn .n{background:var(--y);color:#111;border-radius:99px;min-width:22px;height:22px;font-size:.75rem;font-weight:800;display:grid;place-items:center;padding:0 6px}
+.banner{margin:18px 0;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr;background:linear-gradient(120deg,#14532d,#15803d);color:#fff;min-height:300px}
+.banner .t{padding:38px}
+.pill{display:inline-block;background:rgba(255,255,255,.16);padding:6px 12px;border-radius:99px;font-weight:700;font-size:.78rem}
+h1{font-weight:800;font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.02em;margin:14px 0 12px}
+.banner p{opacity:.92;margin:0 0 22px;max-width:28em}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:14px;font-weight:800;background:#fff;color:var(--g)}
+.banner .im{background:url(../assets/img/products/dry-fruits.jpg) center/cover}
+.perks{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:24px}
+.perks div{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-weight:700;font-size:.88rem}
+.perks .ic{width:36px;height:36px;padding:8px;border-radius:12px;background:var(--gl);color:var(--g)}
+h2{font-size:1.4rem;font-weight:800;margin:28px 0 14px}
+.rail{display:flex;gap:16px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.rail a{flex:none;display:grid;justify-items:center;gap:6px;width:96px;font-weight:700;font-size:.8rem;text-align:center}
+.rail img{width:80px;height:80px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:14px;position:sticky;top:68px;z-index:20;background:var(--bg);padding:10px 0}
+.chips button{flex:none;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff;font:700 .88rem "Plus Jakarta Sans";color:var(--fg);cursor:pointer}
+.chips button small{color:var(--mute)}.chips button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}.chips button[aria-pressed=true] small{color:#d1fadf}
+.note{font-size:.82rem;color:var(--mute);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;display:flex;flex-direction:column}
+.pc-im{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden}.pc-im img{width:100%;height:100%;object-fit:cover}
+.pc-bd{position:absolute;top:8px;left:8px;background:var(--y);font-weight:800;font-size:.7rem;padding:3px 8px;border-radius:8px}
+.pc-bo{padding:10px 2px 2px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc-cat{margin:0;font-size:.72rem;color:var(--g);font-weight:700}
+.pc-nm{margin:0;font-size:.98rem;font-weight:700;line-height:1.3}
+.pc-ds{display:none}
+.pc-sz{display:flex;flex-wrap:wrap;gap:5px}
+.pc-sz button{min-height:32px;padding:0 9px;border-radius:8px;border:1px solid var(--line);background:#fff;font:600 .74rem "Plus Jakarta Sans";color:var(--fg);cursor:pointer}
+.pc-sz button[aria-pressed=true]{background:var(--gl);border-color:var(--g);color:var(--g2)}
+.pc-ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:4px}
+.pc-pr{font-weight:800;white-space:nowrap}
+.pc-add{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 14px;border-radius:12px;border:1.5px solid var(--g);background:#fff;color:var(--g);font:800 .85rem "Plus Jakarta Sans";cursor:pointer}
+.pc-add:hover,.pc-add.done{background:var(--g);color:#fff}
+.empty{text-align:center;color:var(--mute)}
+.card2{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:30px 0}
+.card2 h3{margin:0;font-size:1.2rem}.card2 p{margin:4px 0 0;color:var(--mute)}
+.card2 .btn{background:var(--g);color:#fff}
+footer{text-align:center;color:var(--mute);font-size:.85rem;padding:20px 0 30px}
+.bn{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);display:none;grid-template-columns:repeat(4,1fr);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+.bn a,.bn button{display:grid;justify-items:center;gap:2px;min-height:48px;align-content:center;background:none;border:0;font:700 .7rem "Plus Jakarta Sans";color:var(--mute);cursor:pointer;position:relative}
+.bn .on{color:var(--g)}.bn .n{position:absolute;top:0;left:55%;background:var(--g);color:#fff;border-radius:99px;min-width:18px;height:18px;font-size:.65rem;display:grid;place-items:center;padding:0 5px}
+.opt{position:fixed;left:12px;top:76px;z-index:70;background:#000;color:#fff;font:700 12px sans-serif;padding:6px 10px;border-radius:6px}
+@media(max-width:860px){.loc,.hd .cartbtn{display:none}.banner{grid-template-columns:1fr}.banner .im{height:170px;order:-1}.banner .t{padding:22px}.perks{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr}.bn{display:grid}body{padding-bottom:80px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<a class="opt" href="./">← Options · C</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 8h14l-1 12H6L5 8Z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="srch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></g></symbol>
+<symbol id="q" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3l2.3 1.6 2.8-.1.9 2.6 2.2 1.7-.9 2.7.9 2.6-2.2 1.7-.9 2.6-2.8-.1L12 21l-2.3-1.6-2.8.1-.9-2.6-2.2-1.7.9-2.6-.9-2.7L6 7l.9-2.6 2.8.1z"/><path d="m9 12 2 2 4-4.5"/></g></symbol>
+<symbol id="leaf" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 19c0-8 5-13.5 15-14-.3 9.8-6 15-14 15"/><path d="M5 19c3-4 6-6.5 9.5-8.5"/></g></symbol>
+<symbol id="truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M2.5 6.5h11V16h-11zM13.5 9.5h4l3 3.2V16h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></g></symbol>
+<symbol id="store" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3.5 9.5 5 4.5h14l1.5 5M5 12v7.5h14V12M3.5 9.5a2.8 2.8 0 0 0 5.6 0 2.8 2.8 0 0 0 5.8 0 2.8 2.8 0 0 0 5.6 0"/></g></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-5-5 5 5-5 5"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 10.5 12 4l8 6.5V20h-5v-6H9v6H4z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></g></symbol><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.82.83-3.03-.2-.31a8.2 8.2 0 1 1 6.95 3.85Z"/></symbol></svg>
+<header><div class="w hd"><img src="../assets/img/logo-round.jpg" alt="Zony Spices"><div class="loc">Delivering islandwide<b>Mawanella · Open till 11 PM</b></div><label class="srch"><svg class="ic"><use href="#srch"/></svg><input id="qq" data-search type="search" placeholder="Search chilli, cashews, coconut oil…" aria-label="Search products"></label><button class="cartbtn" data-cart-open aria-label="Open cart"><svg class="ic"><use href="#bag"/></svg>Cart<span class="n" data-cart-count></span></button></div></header>
+<main class="w">
+<section class="banner"><div class="t"><span class="pill">Retail &amp; Wholesale</span><h1>Where flavor begins. Delivered to your door.</h1><p>Spices, dry fruits, nuts and coconut oil. Add to cart and send your order on WhatsApp.</p><a class="btn" href="#shop">Start shopping<svg class="ic"><use href="#arr"/></svg></a></div><div class="im" role="img" aria-label="Dry fruits"></div></section>
+<div class="perks"><div><svg class="ic"><use href="#q"/></svg>Premium quality</div><div><svg class="ic"><use href="#leaf"/></svg>Fresh stock</div><div><svg class="ic"><use href="#truck"/></svg>Islandwide delivery</div><div><svg class="ic"><use href="#store"/></svg>Wholesale rates</div></div>
+<h2>Shop by category</h2>
+<div class="rail"><a href="#shop" data-cat-link="spices"><img src="../assets/img/products/chilli-powder.jpg" alt="">Spices &amp; Salt</a><a href="#shop" data-cat-link="tea"><img src="../assets/img/products/green-tea.jpg" alt="">Tea</a><a href="#shop" data-cat-link="dryfruits"><img src="../assets/img/products/dried-kiwi.jpg" alt="">Dry Fruits &amp; Nuts</a><a href="#shop" data-cat-link="pantry"><img src="../assets/img/products/desiccated-coconut.jpg" alt="">Coconut &amp; Pantry</a><a href="#shop" data-cat-link="dryfruits"><img src="../assets/img/products/cashews.jpg" alt="">Cashews</a></div>
+<h2 id="shop">All products</h2><div class="chips" id="chips" role="group" aria-label="Categories"></div><p class="note">Sample prices for now. Final prices confirmed on WhatsApp.</p>
+<div class="grid" id="grid"></div><p class="empty" id="empty" hidden>No match. Ask us on WhatsApp.</p>
+<section class="card2"><div><h3>Running a shop, hotel or restaurant?</h3><p>Get wholesale prices and regular delivery.</p></div><a class="btn" data-wa="Hi Zony Spices! I'd like a WHOLESALE quote." href="#">Wholesale enquiry</a></section>
+</main>
+<footer>Zony Spices · In front of Cargills Food City, Mawanella · 077 909 9824</footer>
+<nav class="bn" aria-label="Bottom"><a class="on" href="#"><svg class="ic"><use href="#home"/></svg>Home</a><a href="#shop"><svg class="ic"><use href="#i-grid"/></svg>Shop</a><button data-cart-open><svg class="ic"><use href="#bag"/></svg>Cart<span class="n" data-cart-count></span></button><a data-wa href="#"><svg class="ic"><use href="#wa"/></svg>Chat</a></nav>
+<script src="../assets/js/products.js"></script><script src="cart.js"></script><script src="shop.js"></script>
+</body></html>
