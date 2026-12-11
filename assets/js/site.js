@@ -120,3 +120,15 @@
   applyLang(false);
   setInterval(status, 60000);
 })();
+
+/* light / dark toggle */
+(function(){
+  var root=document.documentElement;
+  document.querySelectorAll("[data-theme-toggle]").forEach(function(b){
+    b.addEventListener("click",function(){
+      var light=root.dataset.theme!=="light";
+      if(light) root.dataset.theme="light"; else delete root.dataset.theme;
+      try{localStorage.setItem("zony-theme",light?"light":"dark")}catch(e){}
+    });
+  });
+})();
